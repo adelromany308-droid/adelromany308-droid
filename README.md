@@ -4,7 +4,7 @@ Minia National University, Egypt | Expected graduation 2028</p>
 
 <p align="center">
   <a href="https://adelromany308-droid.github.io/Romany-Adel-portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/romanyadel"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/romany-adel-31a9b6341/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://www.kaggle.com/romanyadel3"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"></a>
 </p>
 
